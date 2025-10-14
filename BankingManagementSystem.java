@@ -123,9 +123,9 @@ public class BankingManagementSystem {
         loans.put(loan.getLoanId(), loan);
 
         if (approved) {
-            System.out.println("✅ Loan Approved! Loan ID: " + loan.getLoanId());
+            System.out.println(" Loan Approved! Loan ID: " + loan.getLoanId());
         } else {
-            System.out.println("❌ Loan Rejected! Eligibility criteria not met.");
+            System.out.println(" Loan Rejected! Eligibility criteria not met.");
             System.out.println("  - Minimum total balance required: ₹5000");
             System.out.println("  - Loan amount ≤ 5 × Total balance");
         }
@@ -319,3 +319,4 @@ class Loan {
     public String getLoanId() { return loanId; }
     public boolean isApproved() { return approved; }
 }
+
